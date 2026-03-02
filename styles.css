@@ -52,6 +52,8 @@ p {
 }
 .postcard-footer {
 	text-align: center;
-	color: darkgrey;
+}
+button {
+	background-color: gray;
 	padding: 5px;
 }
